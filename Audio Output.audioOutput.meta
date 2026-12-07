@@ -1,0 +1,16 @@
+- !<AssetImportMetadata/ff9e69d6-2e68-4599-ab6d-b93e11809e11>
+  ImportedAssetIds:
+    AudioOutput: !<reference> 2e10f51b-acd6-449b-b09d-5e74c4788654
+  ImporterName: AudioOutputImporter
+  PrimaryAsset: !<reference> 2e10f51b-acd6-449b-b09d-5e74c4788654
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000

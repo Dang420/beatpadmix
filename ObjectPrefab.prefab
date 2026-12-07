@@ -1,0 +1,7 @@
+- !<ObjectPrefab/b02487f4-35db-4be8-a782-5ca7aec89950>
+  PackagePath: ""
+  objects:
+    []
+  LazyLoading: false
+  RetainAssets: true
+  PreviewEnvironment: !<reference> 00000000-0000-0000-0000-000000000000

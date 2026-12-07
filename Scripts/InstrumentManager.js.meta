@@ -1,0 +1,53 @@
+- !<AssetImportMetadata/a8bc99cd-f992-4454-a832-8ad7a72a66d2>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> adbc51a2-e4af-4d70-a816-426560344fb5
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> adbc51a2-e4af-4d70-a816-426560344fb5
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 0d43b82b-4fb4-47e1-9428-38c0264fe198
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/0d43b82b-4fb4-47e1-9428-38c0264fe198>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  ComponentUid: b58ba6da-faf4-4007-a26e-81a0882f0d84
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    drums: false
+    guitar: false
+    keyboard: false
+    organ: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - keyboard: !<reference.AudioTrackAsset[]>
+        []
+      organ: !<reference.AudioTrackAsset[]>
+        []
+      guitar: !<reference.AudioTrackAsset[]>
+        []
+      drums: !<reference.AudioTrackAsset[]>
+        []
+  ScriptTypes:
+    -
+      {}

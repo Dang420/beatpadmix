@@ -1,0 +1,13 @@
+- !<Scene/36938860-8ab7-476a-8337-a9dffb980fe5>
+  PackagePath: ""
+  objects:
+    []
+  layers: !<Layers/da68d8ec-cc64-4937-83ac-95b5d568617b>
+    userLayers:
+      []
+  RenderOutput: !<reference> 00000000-0000-0000-0000-000000000000
+  RenderPreviewOutput: !<reference> 00000000-0000-0000-0000-000000000000
+  RenderOverlayOutput: !<reference> 00000000-0000-0000-0000-000000000000
+  PhysicsRootWorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  PrefabPreviewEnvironmentInitialized: false
+  PrefabPreviewEnvironment: !<reference> 00000000-0000-0000-0000-000000000000

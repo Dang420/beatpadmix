@@ -1,0 +1,16 @@
+- !<AssetImportMetadata/a5cbc0a8-a360-4a6f-a3cc-de27c5ec0057>
+  ImportedAssetIds:
+    ObjectPrefab: !<reference> b02487f4-35db-4be8-a782-5ca7aec89950
+  ImporterName: ObjectPrefabImporter
+  PrimaryAsset: !<reference> b02487f4-35db-4be8-a782-5ca7aec89950
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000

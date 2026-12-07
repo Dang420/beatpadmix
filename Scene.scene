@@ -1,0 +1,986 @@
+- !<Scene/0a1ccb1a-fe88-4fbb-9883-e3af3c75fd99>
+  PackagePath: ""
+  objects:
+    - !<own> 00000000-0000-0065-0000-000000000064
+    - !<own> 0005641c-028d-459a-0000-000000014b4d
+    - !<own> b3268f4c-bff8-4357-a2ca-63e66871615a
+  layers: !<Layers/267ee9a7-aff2-4f9d-9a49-f71214747d03>
+    userLayers:
+      []
+  RenderOutput: !<reference> 923415f5-4245-4675-ade1-6d69d6d23e71
+  RenderPreviewOutput: !<reference> 923415f5-4245-4675-ade1-6d69d6d23e71
+  RenderOverlayOutput: !<reference> 00000000-0000-0000-0000-000000000000
+  PhysicsRootWorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
+  PrefabPreviewEnvironmentInitialized: true
+  PrefabPreviewEnvironment: !<reference> b02487f4-35db-4be8-a782-5ca7aec89950
+- !<SceneObject/00000000-0000-0065-0000-000000000064>
+  PrefabRemaps:
+    []
+  Name: Camera Object
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -2.389444, y: 137.313553, z: 228.809738}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 00000000-0000-0065-0000-000000000065
+- !<Camera/00000000-0000-0065-0000-000000000065>
+  PrefabRemaps:
+    []
+  Name: Camera
+  Enabled: true
+  renderLayer: 1
+  MipmapLevel: 0
+  RenderOrder: 0
+  Size: 20.000000
+  Near: 1.000000
+  Far: 1000.000000
+  Fov: 63.541019
+  ClearColor: !<CameraClearColor>
+    Mode: None
+    Color: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  ClearDepth: !<CameraClearDepth>
+    Mode: Value
+    Value: 1.000000
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  Aspect: 1.000000
+  CameraType: Perspective
+  DepthMode: Regular
+  DeviceProperty: All
+  AspectPreset: Custom
+  OitLayers: NoOit
+  RenderTarget: !<reference> 923415f5-4245-4675-ade1-6d69d6d23e71
+  DepthStencilRenderTarget: !<reference> 00000000-0000-0000-0000-000000000000
+  MaskTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  RayTracing: !<reference> 00000000-0000-0000-0000-000000000000
+  DevicePropertiesSource: !<reference> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/0005641c-028d-459a-0000-000000014b4d>
+  PrefabRemaps:
+    []
+  Name: Lighting
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 00056e79-b066-62ca-0000-000000001406
+    - !<own> 0005641c-028d-4630-0000-000000014b56
+  Components:
+    []
+- !<SceneObject/0005641c-028d-4630-0000-000000014b56>
+  PrefabRemaps:
+    []
+  Name: Light
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 54.290161, y: 329.950378, z: -150.931580}
+    Rotation: {x: 70.000000, y: 10.000000, z: 150.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 0005641c-028d-463e-0000-000000014b59
+- !<LightSource/0005641c-028d-463e-0000-000000014b59>
+  PrefabRemaps:
+    []
+  Name: Light Source
+  Enabled: true
+  renderLayer: 1310719
+  LightType: Directional
+  Intensity: 1.000000
+  ShadowDensity: 0.440000
+  ShadowBlurRadius: 4.000000
+  ShadowTextureSize: 512
+  AutoLightSourcePosition: true
+  AutoShadowFrustumSize: true
+  AutoShadowFrustumSizeExtend: 2.000000
+  ShadowFrustumSize: 30.000000
+  ShadowFrustumNearClipPlane: 1.000000
+  ShadowFrustumFarClipPlane: 1000.000000
+  UseEnvMapFromCamera: false
+  EnvMapFromCameraMode: Auto
+  EstimationSharpness: 1.000000
+  EnvMapExposure: 1.000000
+  EnvMapRotation: 0.000000
+  DiffuseEnvTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  SpecularEnvTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  Color: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowColor: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+  DynamicEnvInputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  InnerConeAngle: 0.000000
+  OuterConeAngle: 45.000000
+  FalloffType: None
+  FalloffRange: .inf
+  ShadowType: None
+- !<SceneObject/00056e79-b066-62ca-0000-000000001406>
+  PrefabRemaps:
+    []
+  Name: Envmap
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.802116, y: 276.539948, z: -223.353638}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 00056e79-b066-62f1-0000-000000001409
+- !<LightSource/00056e79-b066-62f1-0000-000000001409>
+  PrefabRemaps:
+    []
+  Name: Light Source
+  Enabled: true
+  renderLayer: 1310719
+  LightType: EnvMap
+  Intensity: 1.000000
+  ShadowDensity: 1.000000
+  ShadowBlurRadius: 0.000000
+  ShadowTextureSize: 512
+  AutoLightSourcePosition: false
+  AutoShadowFrustumSize: false
+  AutoShadowFrustumSizeExtend: 2.000000
+  ShadowFrustumSize: 30.000000
+  ShadowFrustumNearClipPlane: 1.000000
+  ShadowFrustumFarClipPlane: 1000.000000
+  UseEnvMapFromCamera: false
+  EnvMapFromCameraMode: Auto
+  EstimationSharpness: 1.000000
+  EnvMapExposure: 1.000000
+  EnvMapRotation: 0.000000
+  DiffuseEnvTexture: !<reference> 2013a19b-93c1-4f21-b7ea-876a33550c7b
+  SpecularEnvTexture: !<reference> d795fd46-e16b-4cb9-8dfb-4ef227298f7a
+  Color: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowColor: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+  DynamicEnvInputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  InnerConeAngle: 0.000000
+  OuterConeAngle: 45.000000
+  FalloffType: None
+  FalloffRange: .inf
+  ShadowType: None
+- !<SceneObject/04a3cec9-9a49-476f-b879-8dc7a85fe6c0>
+  PrefabRemaps:
+    []
+  Name: Pad_5
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -30.000000, y: 22.300713, z: 35.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 50.000000, y: 8.000000, z: 50.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 653b2050-3a54-4dc8-8379-d3efa673d466
+    - !<own> c4f30d01-e68f-44a3-a285-078d4ccd89df
+    - !<own> f672d69b-f1a2-4f7a-8661-f081020bfbd9
+    - !<own> d03fc888-8b44-4dd3-ad27-4fc91fd2894d
+- !<ScriptComponent/0610c5c4-a58a-4494-b6da-56cb7f85c771>
+  PrefabRemaps:
+    []
+  Name: Pad
+  Enabled: true
+  ScriptAsset: !<reference> b6af12d1-d0c2-4791-b91a-06db5b78d59f
+  ScriptInputsDefault:
+    autoTest: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      padIndex: 1
+      instrumentManagerScript: !<reference.ScriptComponent> 566084d4-5d98-45bc-b509-8b83bef048e7
+      audio: !<reference.AudioComponent> bfa467a6-a473-423d-861a-2ad2f2133e1b
+      interaction: !<reference.InteractionComponent> 386a1c36-3e28-4c93-adad-277f1150ff33
+      autoTest: false
+      meshVisual: !<reference.RenderMeshVisual> b09c6ca8-0075-4957-aa8c-131fd79534a8
+      flashWhite: true
+      flashWhiteMaterial: !<reference.Material> a2e306df-fabb-4c48-8cb5-6b132e723e12
+  ScriptTypes:
+    "":
+      {}
+- !<ScriptComponent/126cb272-02c3-4674-bb00-c5f45c309ea4>
+  PrefabRemaps:
+    []
+  Name: Pad
+  Enabled: true
+  ScriptAsset: !<reference> b6af12d1-d0c2-4791-b91a-06db5b78d59f
+  ScriptInputsDefault:
+    padIndex: true
+    flashWhite: true
+    flashWhiteMaterial: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      padIndex: 0
+      instrumentManagerScript: !<reference.ScriptComponent> 566084d4-5d98-45bc-b509-8b83bef048e7
+      audio: !<reference.AudioComponent> da66f947-73f6-4c6c-92a1-4b58b8558b12
+      interaction: !<reference.InteractionComponent> 6bb5da7d-77c4-4ef9-9718-c9f7421dc493
+      autoTest: true
+      meshVisual: !<reference.RenderMeshVisual> ec1aad2b-0459-4f28-b38c-6d979be1a84f
+      flashWhite: false
+      flashWhiteMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    "":
+      {}
+- !<InteractionComponent/14b45866-be5f-4446-8b8e-7f80b757ca86>
+  PrefabRemaps:
+    []
+  Name: Interaction
+  Enabled: true
+  Camera: !<reference> 00000000-0000-0000-0000-000000000000
+  MinimumTouchSize: 0.000000
+  DepthFilter: true
+  MeshVisuals:
+    []
+- !<RenderMeshVisual/1b5dc41f-1bb8-44d9-af45-7a8b40b2dfd9>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> abd22494-96a2-4482-a673-7f4168fd28c1
+  Mesh: !<reference> 1d46e0dd-c0cd-4b39-b248-327c28140316
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/36ff6fd2-0222-4639-8762-fb144319a385>
+  PrefabRemaps:
+    []
+  Name: Pad_3
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 90.000000, y: 22.023651, z: -35.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 50.000000, y: 8.000000, z: 50.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> f11d2c3b-1eb6-41a0-8265-e55844df73a8
+    - !<own> 14b45866-be5f-4446-8b8e-7f80b757ca86
+    - !<own> 73e61c2d-c496-4612-8e23-ecf3d3ffb2b6
+    - !<own> aa7273c8-bc12-439e-befd-5c252b57ba66
+- !<InteractionComponent/386a1c36-3e28-4c93-adad-277f1150ff33>
+  PrefabRemaps:
+    []
+  Name: Interaction
+  Enabled: true
+  Camera: !<reference> 00000000-0000-0000-0000-000000000000
+  MinimumTouchSize: 0.000000
+  DepthFilter: true
+  MeshVisuals:
+    []
+- !<SceneObject/3c6e9236-b0d3-430a-8309-3d77a130cc00>
+  PrefabRemaps:
+    []
+  Name: StageLogic
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 566084d4-5d98-45bc-b509-8b83bef048e7
+- !<SceneObject/40866252-e851-49c1-adfa-c8a22d0e7a39>
+  PrefabRemaps:
+    []
+  Name: Pad_1
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -30.000000, y: 21.678516, z: -35.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 50.000000, y: 8.000000, z: 50.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b09c6ca8-0075-4957-aa8c-131fd79534a8
+    - !<own> 386a1c36-3e28-4c93-adad-277f1150ff33
+    - !<own> bfa467a6-a473-423d-861a-2ad2f2133e1b
+    - !<own> 0610c5c4-a58a-4494-b6da-56cb7f85c771
+- !<ScriptComponent/42a67caa-df51-435d-87cb-3e34c99ceeb2>
+  PrefabRemaps:
+    []
+  Name: Pad
+  Enabled: true
+  ScriptAsset: !<reference> b6af12d1-d0c2-4791-b91a-06db5b78d59f
+  ScriptInputsDefault:
+    autoTest: true
+    flashWhite: true
+    flashWhiteMaterial: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      padIndex: 7
+      instrumentManagerScript: !<reference.ScriptComponent> 566084d4-5d98-45bc-b509-8b83bef048e7
+      audio: !<reference.AudioComponent> d0aa7cf8-7112-410a-b9b6-8dd6574f735a
+      interaction: !<reference.InteractionComponent> 5456b7d6-c99f-4435-abba-7d7aae3374bf
+      autoTest: false
+      meshVisual: !<reference.RenderMeshVisual> 7c5eba0b-cd11-4f7a-bbe7-e8b8fc1ace7d
+      flashWhite: false
+      flashWhiteMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    "":
+      {}
+- !<InteractionComponent/4d6603de-74d7-41c4-b4c9-ca186b301272>
+  PrefabRemaps:
+    []
+  Name: Interaction
+  Enabled: true
+  Camera: !<reference> 00000000-0000-0000-0000-000000000000
+  MinimumTouchSize: 0.000000
+  DepthFilter: true
+  MeshVisuals:
+    []
+- !<InteractionComponent/5456b7d6-c99f-4435-abba-7d7aae3374bf>
+  PrefabRemaps:
+    []
+  Name: Interaction
+  Enabled: true
+  Camera: !<reference> 00000000-0000-0000-0000-000000000000
+  MinimumTouchSize: 0.000000
+  DepthFilter: true
+  MeshVisuals:
+    []
+- !<ScriptComponent/566084d4-5d98-45bc-b509-8b83bef048e7>
+  PrefabRemaps:
+    []
+  Name: InstrumentManager
+  Enabled: true
+  ScriptAsset: !<reference> adbc51a2-e4af-4d70-a816-426560344fb5
+  ScriptInputsDefault:
+    drums: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      keyboard: !<reference.AudioTrackAsset[]>
+        - !<reference> f38f25b6-03be-4a7d-bc7f-1de3dea9606e
+        - !<reference> 6c6d000a-aaed-47dd-a079-f11279b5dc81
+        - !<reference> e441f2c1-8dbd-40a9-9ce0-b805e6ab7a84
+        - !<reference> 07024d76-a696-4228-81e5-6577293084fe
+        - !<reference> 55307efb-f802-4d91-a218-ab198ea404d1
+        - !<reference> 8979d75e-95d4-4f74-b2e0-4b177b1d2e23
+        - !<reference> 1b1cc1fe-7dd8-40d2-bf35-62e6151e909b
+        - !<reference> d092f40d-163e-4116-b071-0728cb55ba46
+      organ: !<reference.AudioTrackAsset[]>
+        - !<reference> f422da99-aa81-4fae-bfbd-c39dfa87e5ad
+        - !<reference> 804b492b-6195-4d90-975f-57389dc872df
+        - !<reference> bd47b5e3-077f-445f-bc8b-1380fa0599a3
+        - !<reference> 659b1c4d-6733-4a9c-a7f9-859b3dbd6f14
+        - !<reference> 7b963e96-b81f-45ac-94c2-8045dcd8a3ef
+        - !<reference> 84191164-3b47-4096-91a5-a746e099a433
+        - !<reference> 53275356-df34-4490-b12b-cc33112aa21d
+        - !<reference> eb52cf5d-cc84-4b97-84ea-3253b7d00f4d
+      guitar: !<reference.AudioTrackAsset[]>
+        - !<reference> bbe86f1f-77c8-4cc8-aadb-bbe1726165e8
+        - !<reference> 8b5749e5-4e8f-41f4-8a8a-80853f3b034c
+        - !<reference> d68d905e-8e76-4795-9b81-a9c3604ef84f
+        - !<reference> a312ccab-3b57-4361-88b9-8c405e5d16e8
+        - !<reference> 0069059d-f2ae-454a-b156-b8e7254c9e8d
+        - !<reference> a29d5283-5344-4cb8-aeaf-69a1e73b5aec
+        - !<reference> 5f221a5f-9a14-4ac0-b6d8-03dff0267f11
+        - !<reference> 3c1d2cf3-4dd5-4467-8d2f-9745e5b4d61d
+      drums: !<reference.AudioTrackAsset[]>
+        []
+  ScriptTypes:
+    "":
+      {}
+- !<RenderMeshVisual/653b2050-3a54-4dc8-8379-d3efa673d466>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 2f64793e-2ca7-4715-b395-55354bae9f03
+  Mesh: !<reference> 1d46e0dd-c0cd-4b39-b248-327c28140316
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/6781e9c8-0e68-4850-8a8b-8bb8d3093725>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> ae6e4d66-40aa-4c54-b344-ff20dcac21ea
+  Mesh: !<reference> 1d46e0dd-c0cd-4b39-b248-327c28140316
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/680d3aa1-c3ce-49ce-a833-65d7cee4cd8a>
+  PrefabRemaps:
+    []
+  Name: Pads
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 77b925d4-429c-4700-b7bf-a2b75eaeeeac
+    - !<own> 40866252-e851-49c1-adfa-c8a22d0e7a39
+    - !<own> b7ffb504-2cc5-413c-bc66-6ca2df73e966
+    - !<own> 36ff6fd2-0222-4639-8762-fb144319a385
+    - !<own> 80984f86-c17a-45e3-990c-065f8f7ab023
+    - !<own> 04a3cec9-9a49-476f-b879-8dc7a85fe6c0
+    - !<own> a56b3262-bf42-4915-8945-ff738694431e
+    - !<own> 75bd0a24-e2cb-4c35-82f6-95ba4f78f5f9
+  Components:
+    []
+- !<InteractionComponent/6bb5da7d-77c4-4ef9-9718-c9f7421dc493>
+  PrefabRemaps:
+    []
+  Name: Interaction
+  Enabled: true
+  Camera: !<reference> 00000000-0000-0000-0000-000000000000
+  MinimumTouchSize: 0.000000
+  DepthFilter: true
+  MeshVisuals:
+    []
+- !<InteractionComponent/7136cfca-8ced-439b-953b-115383e3127e>
+  PrefabRemaps:
+    []
+  Name: Interaction
+  Enabled: true
+  Camera: !<reference> 00000000-0000-0000-0000-000000000000
+  MinimumTouchSize: 0.000000
+  DepthFilter: true
+  MeshVisuals:
+    []
+- !<AudioComponent/73e61c2d-c496-4612-8e23-ecf3d3ffb2b6>
+  PrefabRemaps:
+    []
+  Name: Audio
+  Enabled: true
+  AudioTrack: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableAutoplayLoop: false
+  Volume: 1.000000
+  EnableMixToSnap: false
+  RecordVolume: 1.000000
+  EnableSpatialAudio: false
+  EnableDistanceEffect: false
+  CurveType: Logarithm
+  MinDistance: 0.000000
+  MaxDistance: 100.000000
+  EnableDirectivityEffect: false
+  EnablePositionEffect: false
+- !<SceneObject/75bd0a24-e2cb-4c35-82f6-95ba4f78f5f9>
+  PrefabRemaps:
+    []
+  Name: Pad_7
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 90.000000, y: 21.723022, z: 35.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 50.000000, y: 8.000000, z: 50.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 7c5eba0b-cd11-4f7a-bbe7-e8b8fc1ace7d
+    - !<own> 5456b7d6-c99f-4435-abba-7d7aae3374bf
+    - !<own> d0aa7cf8-7112-410a-b9b6-8dd6574f735a
+    - !<own> 42a67caa-df51-435d-87cb-3e34c99ceeb2
+- !<SceneObject/77b925d4-429c-4700-b7bf-a2b75eaeeeac>
+  PrefabRemaps:
+    []
+  Name: Pad_0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -90.000000, y: 24.101059, z: -35.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 50.000000, y: 8.000000, z: 50.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> ec1aad2b-0459-4f28-b38c-6d979be1a84f
+    - !<own> 6bb5da7d-77c4-4ef9-9718-c9f7421dc493
+    - !<own> da66f947-73f6-4c6c-92a1-4b58b8558b12
+    - !<own> 126cb272-02c3-4674-bb00-c5f45c309ea4
+- !<RenderMeshVisual/7c5eba0b-cd11-4f7a-bbe7-e8b8fc1ace7d>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8559db37-69c3-46e4-80eb-b89c225330c2
+  Mesh: !<reference> 1d46e0dd-c0cd-4b39-b248-327c28140316
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/80984f86-c17a-45e3-990c-065f8f7ab023>
+  PrefabRemaps:
+    []
+  Name: Pad_4
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -90.000000, y: 23.001045, z: 35.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 50.000000, y: 8.000000, z: 50.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 1b5dc41f-1bb8-44d9-af45-7a8b40b2dfd9
+    - !<own> 4d6603de-74d7-41c4-b4c9-ca186b301272
+    - !<own> a9f032c8-25ad-4d65-8f93-72f6b4c9390b
+    - !<own> df6d1b15-7b6c-4ec1-81f4-76d92247d0ad
+- !<InteractionComponent/920a84a9-bc61-49ae-ba2b-1620b28e92a4>
+  PrefabRemaps:
+    []
+  Name: Interaction
+  Enabled: true
+  Camera: !<reference> 00000000-0000-0000-0000-000000000000
+  MinimumTouchSize: 0.000000
+  DepthFilter: true
+  MeshVisuals:
+    []
+- !<AudioComponent/a53a470f-273d-40f7-af4b-8e362bd26e1a>
+  PrefabRemaps:
+    []
+  Name: Audio
+  Enabled: true
+  AudioTrack: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableAutoplayLoop: false
+  Volume: 1.000000
+  EnableMixToSnap: false
+  RecordVolume: 1.000000
+  EnableSpatialAudio: false
+  EnableDistanceEffect: false
+  CurveType: Logarithm
+  MinDistance: 0.000000
+  MaxDistance: 100.000000
+  EnableDirectivityEffect: false
+  EnablePositionEffect: false
+- !<SceneObject/a56b3262-bf42-4915-8945-ff738694431e>
+  PrefabRemaps:
+    []
+  Name: Pad_6
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 30.000000, y: 21.554520, z: 35.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 50.000000, y: 8.000000, z: 50.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> fcba3710-73b9-4629-8987-6d701c310fb6
+    - !<own> 920a84a9-bc61-49ae-ba2b-1620b28e92a4
+    - !<own> a53a470f-273d-40f7-af4b-8e362bd26e1a
+    - !<own> bc72f789-8512-45c5-9fb4-baadd42a8fb6
+- !<AudioComponent/a9f032c8-25ad-4d65-8f93-72f6b4c9390b>
+  PrefabRemaps:
+    []
+  Name: Audio
+  Enabled: true
+  AudioTrack: !<reference> 2e10f51b-acd6-449b-b09d-5e74c4788654
+  EnableAutoplayLoop: false
+  Volume: 1.000000
+  EnableMixToSnap: false
+  RecordVolume: 1.000000
+  EnableSpatialAudio: false
+  EnableDistanceEffect: false
+  CurveType: Logarithm
+  MinDistance: 0.000000
+  MaxDistance: 100.000000
+  EnableDirectivityEffect: false
+  EnablePositionEffect: false
+- !<ScriptComponent/aa7273c8-bc12-439e-befd-5c252b57ba66>
+  PrefabRemaps:
+    []
+  Name: Pad
+  Enabled: true
+  ScriptAsset: !<reference> b6af12d1-d0c2-4791-b91a-06db5b78d59f
+  ScriptInputsDefault:
+    autoTest: true
+    flashWhite: true
+    flashWhiteMaterial: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      padIndex: 3
+      instrumentManagerScript: !<reference.ScriptComponent> 566084d4-5d98-45bc-b509-8b83bef048e7
+      audio: !<reference.AudioComponent> 73e61c2d-c496-4612-8e23-ecf3d3ffb2b6
+      interaction: !<reference.InteractionComponent> 14b45866-be5f-4446-8b8e-7f80b757ca86
+      autoTest: false
+      meshVisual: !<reference.RenderMeshVisual> f11d2c3b-1eb6-41a0-8265-e55844df73a8
+      flashWhite: false
+      flashWhiteMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    "":
+      {}
+- !<RenderMeshVisual/b09c6ca8-0075-4957-aa8c-131fd79534a8>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> bbf6ac23-4556-4617-b5f5-41c53408c065
+  Mesh: !<reference> 1d46e0dd-c0cd-4b39-b248-327c28140316
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/b3268f4c-bff8-4357-a2ca-63e66871615a>
+  PrefabRemaps:
+    []
+  Name: BeatStage
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 680d3aa1-c3ce-49ce-a833-65d7cee4cd8a
+    - !<own> 3c6e9236-b0d3-430a-8309-3d77a130cc00
+  Components:
+    []
+- !<SceneObject/b7ffb504-2cc5-413c-bc66-6ca2df73e966>
+  PrefabRemaps:
+    []
+  Name: Pad_2
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 30.000000, y: 20.821354, z: -35.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 50.000000, y: 8.000000, z: 50.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 6781e9c8-0e68-4850-8a8b-8bb8d3093725
+    - !<own> 7136cfca-8ced-439b-953b-115383e3127e
+    - !<own> c2fe22db-7705-4fc7-ac24-83715c559728
+    - !<own> c66eb9ac-9218-44c6-baa3-3e16cad6a60e
+- !<ScriptComponent/bc72f789-8512-45c5-9fb4-baadd42a8fb6>
+  PrefabRemaps:
+    []
+  Name: Pad
+  Enabled: true
+  ScriptAsset: !<reference> b6af12d1-d0c2-4791-b91a-06db5b78d59f
+  ScriptInputsDefault:
+    autoTest: true
+    flashWhite: true
+    flashWhiteMaterial: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      padIndex: 6
+      instrumentManagerScript: !<reference.ScriptComponent> 566084d4-5d98-45bc-b509-8b83bef048e7
+      audio: !<reference.AudioComponent> a53a470f-273d-40f7-af4b-8e362bd26e1a
+      interaction: !<reference.InteractionComponent> 920a84a9-bc61-49ae-ba2b-1620b28e92a4
+      autoTest: false
+      meshVisual: !<reference.RenderMeshVisual> fcba3710-73b9-4629-8987-6d701c310fb6
+      flashWhite: false
+      flashWhiteMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    "":
+      {}
+- !<AudioComponent/bfa467a6-a473-423d-861a-2ad2f2133e1b>
+  PrefabRemaps:
+    []
+  Name: Audio
+  Enabled: true
+  AudioTrack: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableAutoplayLoop: false
+  Volume: 1.000000
+  EnableMixToSnap: false
+  RecordVolume: 1.000000
+  EnableSpatialAudio: false
+  EnableDistanceEffect: false
+  CurveType: Logarithm
+  MinDistance: 0.000000
+  MaxDistance: 100.000000
+  EnableDirectivityEffect: false
+  EnablePositionEffect: false
+- !<AudioComponent/c2fe22db-7705-4fc7-ac24-83715c559728>
+  PrefabRemaps:
+    []
+  Name: Audio
+  Enabled: true
+  AudioTrack: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableAutoplayLoop: false
+  Volume: 1.000000
+  EnableMixToSnap: false
+  RecordVolume: 1.000000
+  EnableSpatialAudio: false
+  EnableDistanceEffect: false
+  CurveType: Logarithm
+  MinDistance: 0.000000
+  MaxDistance: 100.000000
+  EnableDirectivityEffect: false
+  EnablePositionEffect: false
+- !<InteractionComponent/c4f30d01-e68f-44a3-a285-078d4ccd89df>
+  PrefabRemaps:
+    []
+  Name: Interaction
+  Enabled: true
+  Camera: !<reference> 00000000-0000-0000-0000-000000000000
+  MinimumTouchSize: 0.000000
+  DepthFilter: true
+  MeshVisuals:
+    []
+- !<ScriptComponent/c66eb9ac-9218-44c6-baa3-3e16cad6a60e>
+  PrefabRemaps:
+    []
+  Name: Pad
+  Enabled: true
+  ScriptAsset: !<reference> b6af12d1-d0c2-4791-b91a-06db5b78d59f
+  ScriptInputsDefault:
+    autoTest: true
+    flashWhite: true
+    flashWhiteMaterial: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      padIndex: 2
+      instrumentManagerScript: !<reference.ScriptComponent> 566084d4-5d98-45bc-b509-8b83bef048e7
+      audio: !<reference.AudioComponent> c2fe22db-7705-4fc7-ac24-83715c559728
+      interaction: !<reference.InteractionComponent> 7136cfca-8ced-439b-953b-115383e3127e
+      autoTest: false
+      meshVisual: !<reference.RenderMeshVisual> 6781e9c8-0e68-4850-8a8b-8bb8d3093725
+      flashWhite: false
+      flashWhiteMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    "":
+      {}
+- !<ScriptComponent/d03fc888-8b44-4dd3-ad27-4fc91fd2894d>
+  PrefabRemaps:
+    []
+  Name: Pad
+  Enabled: true
+  ScriptAsset: !<reference> b6af12d1-d0c2-4791-b91a-06db5b78d59f
+  ScriptInputsDefault:
+    autoTest: true
+    flashWhite: true
+    flashWhiteMaterial: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      padIndex: 5
+      instrumentManagerScript: !<reference.ScriptComponent> 566084d4-5d98-45bc-b509-8b83bef048e7
+      audio: !<reference.AudioComponent> f672d69b-f1a2-4f7a-8661-f081020bfbd9
+      interaction: !<reference.InteractionComponent> c4f30d01-e68f-44a3-a285-078d4ccd89df
+      autoTest: false
+      meshVisual: !<reference.RenderMeshVisual> 653b2050-3a54-4dc8-8379-d3efa673d466
+      flashWhite: false
+      flashWhiteMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    "":
+      {}
+- !<AudioComponent/d0aa7cf8-7112-410a-b9b6-8dd6574f735a>
+  PrefabRemaps:
+    []
+  Name: Audio
+  Enabled: true
+  AudioTrack: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableAutoplayLoop: false
+  Volume: 1.000000
+  EnableMixToSnap: false
+  RecordVolume: 1.000000
+  EnableSpatialAudio: false
+  EnableDistanceEffect: false
+  CurveType: Logarithm
+  MinDistance: 0.000000
+  MaxDistance: 100.000000
+  EnableDirectivityEffect: false
+  EnablePositionEffect: false
+- !<AudioComponent/da66f947-73f6-4c6c-92a1-4b58b8558b12>
+  PrefabRemaps:
+    []
+  Name: Audio
+  Enabled: true
+  AudioTrack: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableAutoplayLoop: false
+  Volume: 1.000000
+  EnableMixToSnap: false
+  RecordVolume: 1.000000
+  EnableSpatialAudio: false
+  EnableDistanceEffect: false
+  CurveType: Logarithm
+  MinDistance: 0.000000
+  MaxDistance: 100.000000
+  EnableDirectivityEffect: false
+  EnablePositionEffect: false
+- !<ScriptComponent/df6d1b15-7b6c-4ec1-81f4-76d92247d0ad>
+  PrefabRemaps:
+    []
+  Name: Pad
+  Enabled: true
+  ScriptAsset: !<reference> b6af12d1-d0c2-4791-b91a-06db5b78d59f
+  ScriptInputsDefault:
+    autoTest: true
+    flashWhite: true
+    flashWhiteMaterial: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      padIndex: 4
+      instrumentManagerScript: !<reference.ScriptComponent> 566084d4-5d98-45bc-b509-8b83bef048e7
+      audio: !<reference.AudioComponent> a9f032c8-25ad-4d65-8f93-72f6b4c9390b
+      interaction: !<reference.InteractionComponent> 4d6603de-74d7-41c4-b4c9-ca186b301272
+      autoTest: false
+      meshVisual: !<reference.RenderMeshVisual> 1b5dc41f-1bb8-44d9-af45-7a8b40b2dfd9
+      flashWhite: false
+      flashWhiteMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    "":
+      {}
+- !<RenderMeshVisual/ec1aad2b-0459-4f28-b38c-6d979be1a84f>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 395e3a39-a355-4328-b91d-040d98dd37ff
+  Mesh: !<reference> 1d46e0dd-c0cd-4b39-b248-327c28140316
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/f11d2c3b-1eb6-41a0-8265-e55844df73a8>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> fc2a523a-ed85-4a69-b640-b6e47c48ec5b
+  Mesh: !<reference> 1d46e0dd-c0cd-4b39-b248-327c28140316
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<AudioComponent/f672d69b-f1a2-4f7a-8661-f081020bfbd9>
+  PrefabRemaps:
+    []
+  Name: Audio
+  Enabled: true
+  AudioTrack: !<reference> 00000000-0000-0000-0000-000000000000
+  EnableAutoplayLoop: false
+  Volume: 1.000000
+  EnableMixToSnap: false
+  RecordVolume: 1.000000
+  EnableSpatialAudio: false
+  EnableDistanceEffect: false
+  CurveType: Logarithm
+  MinDistance: 0.000000
+  MaxDistance: 100.000000
+  EnableDirectivityEffect: false
+  EnablePositionEffect: false
+- !<RenderMeshVisual/fcba3710-73b9-4629-8987-6d701c310fb6>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 801950a0-a472-495c-bd45-bcb2e27880f9
+  Mesh: !<reference> 1d46e0dd-c0cd-4b39-b248-327c28140316
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
